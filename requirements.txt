@@ -4,3 +4,8 @@ datasets
 accelerate 
 peft 
 bitsandbytes
+pymupdf 
+llama-cpp-python
+scikit-learn 
+psutil
+matplotlib

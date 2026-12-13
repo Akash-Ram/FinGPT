@@ -1,0 +1,272 @@
+[
+    {
+        "transaction_id":1,
+        "description":"UPI\/423819\/AMZN\/ICICI",
+        "amount":2098,
+        "direction":"DEBIT",
+        "merchant":"Amazon",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":2,
+        "description":"POS AMAZON PAY INDIA",
+        "amount":1299,
+        "direction":"DEBIT",
+        "merchant":"Amazon",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":3,
+        "description":"UPI\/AMAZON\/ORDER\/8832",
+        "amount":850,
+        "direction":"DEBIT",
+        "merchant":"Amazon",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":4,
+        "description":"UPI\/SWIGGY\/98231",
+        "amount":450,
+        "direction":"DEBIT",
+        "merchant":"Swiggy",
+        "category":"Food",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":5,
+        "description":"POS ZOMATO LIMITED",
+        "amount":720,
+        "direction":"DEBIT",
+        "merchant":"Zomato",
+        "category":"Food",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":6,
+        "description":"UPI\/DOMINOS\/PIZZA",
+        "amount":650,
+        "direction":"DEBIT",
+        "merchant":"Dominos",
+        "category":"Food",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":7,
+        "description":"UPI\/DMART\/ICICI\/8821",
+        "amount":2450,
+        "direction":"DEBIT",
+        "merchant":"DMart",
+        "category":"Groceries",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":8,
+        "description":"POS RELIANCE FRESH",
+        "amount":1200,
+        "direction":"DEBIT",
+        "merchant":"Reliance Fresh",
+        "category":"Groceries",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":9,
+        "description":"UPI\/BIGBASKET\/1122",
+        "amount":890,
+        "direction":"DEBIT",
+        "merchant":"BigBasket",
+        "category":"Groceries",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":10,
+        "description":"NEFT HDFC MF SIP 84721",
+        "amount":5000,
+        "direction":"DEBIT",
+        "merchant":"HDFC Mutual Fund",
+        "category":"Investment",
+        "transaction_type":"INVESTMENT"
+    },
+    {
+        "transaction_id":11,
+        "description":"NACH SBI MF SIP",
+        "amount":3000,
+        "direction":"DEBIT",
+        "merchant":"SBI Mutual Fund",
+        "category":"Investment",
+        "transaction_type":"INVESTMENT"
+    },
+    {
+        "transaction_id":12,
+        "description":"UPI\/GROWW\/SIP\/8831",
+        "amount":2500,
+        "direction":"DEBIT",
+        "merchant":"Groww",
+        "category":"Investment",
+        "transaction_type":"INVESTMENT"
+    },
+    {
+        "transaction_id":13,
+        "description":"NEFT SALARY EY GDS",
+        "amount":90000,
+        "direction":"CREDIT",
+        "merchant":"EY",
+        "category":"Salary",
+        "transaction_type":"INCOME"
+    },
+    {
+        "transaction_id":14,
+        "description":"SALARY CREDIT MAHINDRA",
+        "amount":85000,
+        "direction":"CREDIT",
+        "merchant":"Mahindra",
+        "category":"Salary",
+        "transaction_type":"INCOME"
+    },
+    {
+        "transaction_id":15,
+        "description":"UPI\/TRANSFER\/FRIEND\/8821",
+        "amount":2000,
+        "direction":"DEBIT",
+        "merchant":"Personal Transfer",
+        "category":"Transfer",
+        "transaction_type":"TRANSFER"
+    },
+    {
+        "transaction_id":16,
+        "description":"IMPS TRANSFER TO ACCOUNT",
+        "amount":5000,
+        "direction":"DEBIT",
+        "merchant":"Bank Transfer",
+        "category":"Transfer",
+        "transaction_type":"TRANSFER"
+    },
+    {
+        "transaction_id":17,
+        "description":"BESCOM ELECTRICITY BILL",
+        "amount":1800,
+        "direction":"DEBIT",
+        "merchant":"Electricity",
+        "category":"Bills",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":18,
+        "description":"AIRTEL POSTPAID BILL",
+        "amount":799,
+        "direction":"DEBIT",
+        "merchant":"Airtel",
+        "category":"Bills",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":19,
+        "description":"JIO FIBER AUTOPAY",
+        "amount":999,
+        "direction":"DEBIT",
+        "merchant":"Jio",
+        "category":"Bills",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":20,
+        "description":"UBER TRIP\/88213",
+        "amount":350,
+        "direction":"DEBIT",
+        "merchant":"Uber",
+        "category":"Transport",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":21,
+        "description":"OLA RIDE\/98211",
+        "amount":240,
+        "direction":"DEBIT",
+        "merchant":"Ola",
+        "category":"Transport",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":22,
+        "description":"BOOKMYSHOW TICKET",
+        "amount":600,
+        "direction":"DEBIT",
+        "merchant":"BookMyShow",
+        "category":"Entertainment",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":23,
+        "description":"NETFLIX SUBSCRIPTION",
+        "amount":649,
+        "direction":"DEBIT",
+        "merchant":"Netflix",
+        "category":"Entertainment",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":24,
+        "description":"APOLLO PHARMACY",
+        "amount":550,
+        "direction":"DEBIT",
+        "merchant":"Apollo Pharmacy",
+        "category":"Healthcare",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":25,
+        "description":"HOSPITAL PAYMENT\/8832",
+        "amount":2500,
+        "direction":"DEBIT",
+        "merchant":"Hospital",
+        "category":"Healthcare",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":26,
+        "description":"AMAZON REFUND\/88321",
+        "amount":1200,
+        "direction":"CREDIT",
+        "merchant":"Amazon",
+        "category":"Shopping",
+        "transaction_type":"REFUND"
+    },
+    {
+        "transaction_id":27,
+        "description":"SWIGGY REFUND\/8821",
+        "amount":450,
+        "direction":"CREDIT",
+        "merchant":"Swiggy",
+        "category":"Food",
+        "transaction_type":"REFUND"
+    },
+    {
+        "transaction_id":28,
+        "description":"UPI REFUND ZOMATO",
+        "amount":320,
+        "direction":"CREDIT",
+        "merchant":"Zomato",
+        "category":"Food",
+        "transaction_type":"REFUND"
+    },
+    {
+        "transaction_id":29,
+        "description":"UPI\/FLIPKART\/ICICI",
+        "amount":3500,
+        "direction":"DEBIT",
+        "merchant":"Flipkart",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE"
+    },
+    {
+        "transaction_id":30,
+        "description":"POS DECATHLON STORE",
+        "amount":2200,
+        "direction":"DEBIT",
+        "merchant":"Decathlon",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE"
+    }
+]

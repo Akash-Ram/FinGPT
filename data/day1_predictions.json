@@ -1,0 +1,302 @@
+[
+    {
+        "transaction_id":1,
+        "description":"UPI\/423819\/AMZN\/ICICI",
+        "merchant":"Amazon",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Amazon\",\n    \"category\": \"Shopping\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":9.4724156857,
+        "json_valid":true
+    },
+    {
+        "transaction_id":2,
+        "description":"POS AMAZON PAY INDIA",
+        "merchant":"Amazon",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Amazon\",\n    \"category\": \"Shopping\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":7.4670345783,
+        "json_valid":true
+    },
+    {
+        "transaction_id":3,
+        "description":"UPI\/AMAZON\/ORDER\/8832",
+        "merchant":"Amazon",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Amazon\",\n    \"category\": \"Shopping\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":9.6199736595,
+        "json_valid":true
+    },
+    {
+        "transaction_id":4,
+        "description":"UPI\/SWIGGY\/98231",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":7.0541698933,
+        "json_valid":false
+    },
+    {
+        "transaction_id":5,
+        "description":"POS ZOMATO LIMITED",
+        "merchant":"ZOMATO LIMITED",
+        "category":"Food",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"ZOMATO LIMITED\",\n    \"category\": \"Food\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":6.3142294884,
+        "json_valid":true
+    },
+    {
+        "transaction_id":6,
+        "description":"UPI\/DOMINOS\/PIZZA",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":6.2387814522,
+        "json_valid":false
+    },
+    {
+        "transaction_id":7,
+        "description":"UPI\/DMART\/ICICI\/8821",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":6.4171836376,
+        "json_valid":false
+    },
+    {
+        "transaction_id":8,
+        "description":"POS RELIANCE FRESH",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":6.0534830093,
+        "json_valid":false
+    },
+    {
+        "transaction_id":9,
+        "description":"UPI\/BIGBASKET\/1122",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":5.9304859638,
+        "json_valid":false
+    },
+    {
+        "transaction_id":10,
+        "description":"NEFT HDFC MF SIP 84721",
+        "merchant":"Unknown",
+        "category":"Investment",
+        "transaction_type":"INVESTMENT",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Investment\",\n    \"transaction_type\": \"INVESTMENT\"\n}",
+        "latency":6.2841281891,
+        "json_valid":true
+    },
+    {
+        "transaction_id":11,
+        "description":"NACH SBI MF SIP",
+        "merchant":"Unknown",
+        "category":"Investment",
+        "transaction_type":"INVESTMENT",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Investment\",\n    \"transaction_type\": \"INVESTMENT\"\n}",
+        "latency":6.439863205,
+        "json_valid":true
+    },
+    {
+        "transaction_id":12,
+        "description":"UPI\/GROWW\/SIP\/8831",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":6.0570693016,
+        "json_valid":false
+    },
+    {
+        "transaction_id":13,
+        "description":"NEFT SALARY EY GDS",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":6.1271271706,
+        "json_valid":false
+    },
+    {
+        "transaction_id":14,
+        "description":"SALARY CREDIT MAHINDRA",
+        "merchant":"Unknown",
+        "category":"Salary",
+        "transaction_type":"INCOME",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Salary\",\n    \"transaction_type\": \"INCOME\"\n}",
+        "latency":5.9978525639,
+        "json_valid":true
+    },
+    {
+        "transaction_id":15,
+        "description":"UPI\/TRANSFER\/FRIEND\/8821",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":6.1108756065,
+        "json_valid":false
+    },
+    {
+        "transaction_id":16,
+        "description":"IMPS TRANSFER TO ACCOUNT",
+        "merchant":"Unknown",
+        "category":"Transfer",
+        "transaction_type":"TRANSFER",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Transfer\",\n    \"transaction_type\": \"TRANSFER\"\n}",
+        "latency":5.8817636967,
+        "json_valid":true
+    },
+    {
+        "transaction_id":17,
+        "description":"BESCOM ELECTRICITY BILL",
+        "merchant":"BESCOM ELECTRICITY",
+        "category":"Bills",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"BESCOM ELECTRICITY\",\n    \"category\": \"Bills\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":6.5805776119,
+        "json_valid":true
+    },
+    {
+        "transaction_id":18,
+        "description":"AIRTEL POSTPAID BILL",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":5.6666550636,
+        "json_valid":false
+    },
+    {
+        "transaction_id":19,
+        "description":"JIO FIBER AUTOPAY",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":6.0335505009,
+        "json_valid":false
+    },
+    {
+        "transaction_id":20,
+        "description":"UBER TRIP\/88213",
+        "merchant":"Unknown",
+        "category":"Transport",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Transport\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":6.0855088234,
+        "json_valid":true
+    },
+    {
+        "transaction_id":21,
+        "description":"OLA RIDE\/98211",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":5.9023039341,
+        "json_valid":false
+    },
+    {
+        "transaction_id":22,
+        "description":"BOOKMYSHOW TICKET",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":5.894769907,
+        "json_valid":false
+    },
+    {
+        "transaction_id":23,
+        "description":"NETFLIX SUBSCRIPTION",
+        "merchant":"Unknown",
+        "category":"Entertainment",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Entertainment\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":6.0764899254,
+        "json_valid":true
+    },
+    {
+        "transaction_id":24,
+        "description":"APOLLO PHARMACY",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":5.8230359554,
+        "json_valid":false
+    },
+    {
+        "transaction_id":25,
+        "description":"HOSPITAL PAYMENT\/8832",
+        "merchant":"Unknown",
+        "category":"Healthcare",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Healthcare\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":6.2113583088,
+        "json_valid":true
+    },
+    {
+        "transaction_id":26,
+        "description":"AMAZON REFUND\/88321",
+        "merchant":"Amazon",
+        "category":"Shopping",
+        "transaction_type":"EXPENSE",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Amazon\",\n    \"category\": \"Shopping\",\n    \"transaction_type\": \"EXPENSE\"\n}",
+        "latency":5.7409393787,
+        "json_valid":true
+    },
+    {
+        "transaction_id":27,
+        "description":"SWIGGY REFUND\/8821",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":5.9069004059,
+        "json_valid":false
+    },
+    {
+        "transaction_id":28,
+        "description":"UPI REFUND ZOMATO",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":5.7542681694,
+        "json_valid":false
+    },
+    {
+        "transaction_id":29,
+        "description":"UPI\/FLIPKART\/ICICI",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":5.7968041897,
+        "json_valid":false
+    },
+    {
+        "transaction_id":30,
+        "description":"POS DECATHLON STORE",
+        "merchant":"Unknown",
+        "category":"Unknown",
+        "transaction_type":"Unknown",
+        "raw_output":"<think>\n\n<\/think>\n\n{\n    \"merchant\": \"Unknown\",\n    \"category\": \"Unknown\",\n    \"transaction_type\": \"Unknown\"\n}",
+        "latency":6.028626442,
+        "json_valid":false
+    }
+]

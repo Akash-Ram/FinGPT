@@ -6,6 +6,11 @@ __pycache__/
 # C extensions
 *.so
 
+.env
+statements/
+unsloth_compiled_cache/
+dataset/
+
 # Distribution / packaging
 .Python
 build/

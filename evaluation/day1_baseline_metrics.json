@@ -1,0 +1,14 @@
+{
+    "model": "Qwen3-1.7B-Q4_K_M",
+    "device": "CPU",
+    "transactions_processed": 30,
+    "model_load_time_seconds": 16.594202518463135,
+    "total_inference_time_seconds": 190.96822571754456,
+    "average_latency_seconds": 6.365607523918152,
+    "transactions_per_second": 0.15709419662500354,
+    "process_memory_mb": 1119.80859375,
+    "category_accuracy": 0.43333333333333335,
+    "category_macro_f1": 0.5242424242424243,
+    "merchant_accuracy": 0.13333333333333333,
+    "transaction_type_accuracy": 0.4
+}
